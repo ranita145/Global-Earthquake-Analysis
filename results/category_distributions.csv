@@ -1,0 +1,12 @@
+field,label,records,percent
+magnitude_category,Moderate Earthquake (6.0 - 6.9),499,63.81
+magnitude_category,Strong Earthquake (7.0 - 7.9),255,32.61
+magnitude_category,Major Earthquake (>= 8.0),28,3.58
+depth_category,Shallow (< 70 km),619,79.16
+depth_category,Intermediate (70 - 300 km),111,14.19
+depth_category,Deep (> 300 km),52,6.65
+tsunami_status,No Tsunami,478,61.13
+tsunami_status,Tsunami,304,38.87
+risk_category,High Risk,322,41.18
+risk_category,Lower Risk,305,39.0
+risk_category,Medium Risk,155,19.82

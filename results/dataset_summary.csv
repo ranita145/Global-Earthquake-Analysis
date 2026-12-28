@@ -1,0 +1,16 @@
+metric,value
+records,782.0
+columns,29.0
+first_year,2001.0
+last_year,2022.0
+distinct_country_labels,49.0
+distinct_continent_labels,6.0
+missing_cells,0.0
+full_row_duplicates,0.0
+magnitude_min,6.5
+magnitude_max,9.1
+magnitude_mean,6.94
+depth_min_km,2.7
+depth_max_km,670.81
+depth_mean_km,75.88
+potential_location_country_mismatches,357.0
